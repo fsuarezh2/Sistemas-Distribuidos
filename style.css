@@ -1,0 +1,198 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+/* --- BARRA SUPERIOR --- */
+.top-bar {
+    background-color: #0b3b63;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.title-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- BOTONES PRINCIPALES --- */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    gap: 25px;
+}
+
+.menu-btn {
+    width: 320px;
+    padding: 18px;
+    border: 3px solid #0b3b63;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: white;
+    cursor: pointer;
+    box-shadow: 3px 5px 5px rgba(0,0,0,0.3);
+    transition: 0.2s;
+}
+
+.menu-btn:hover {
+    background-color: #e6f0ff;
+}
+
+
+/* ----- TABLA ----- */
+/* ----- TABLA ESTILO PRO ----- */
+.tabla-miembros {
+    width: 80%;
+    margin: 50px auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 18px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Encabezado */
+.tabla-miembros thead tr {
+    background-color: #0b3b63;
+    color: white;
+    font-weight: bold;
+}
+
+/* Celdas */
+.tabla-miembros th,
+.tabla-miembros td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #d6d6d6;
+}
+
+/* Alternar colores */
+.tabla-miembros tr:nth-child(even) {
+    background-color: #f4f8ff;
+}
+
+/* Última fila sin borde */
+.tabla-miembros tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hover */
+.tabla-miembros tr:hover {
+    background-color: #dbe8ff;
+    transition: 0.2s;
+}
+
+.btn-delete {
+    background-color: #d62828;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-delete:hover {
+    background-color: #ff3b3b;
+}
+
+.btn-actualizar {
+    background-color: #00c853;
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-actualizar:hover {
+    background-color: #009624;
+}
+
+
+/* Formulario editar */
+.form-editar label {
+    display:block;
+    margin: 10px 0 6px;
+    font-weight: 600;
+}
+.form-editar input[type="text"],
+.form-editar select {
+    width:100%;
+    padding:10px 12px;
+    border:1px solid #cfcfcf;
+    border-radius:8px;
+    font-size:16px;
+    box-sizing:border-box;
+}
+.btn-confirm {
+    background-color: #0b3b63;
+    color:white;
+    padding: 12px 20px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.btn-confirm:hover { opacity:0.92; }
+
+/* styles2.css - Estilos para el catálogo, cuenta, búsqueda, tablas y logout */
+
+/* ... (todo el CSS anterior se mantiene igual) ... */
+
+/* --- ESTILOS DE LOGOUT --- */
+.btn-logout {
+    background-color: #d62828;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.btn-logout:hover {
+    background-color: #ff3b3b;
+}
+
+.logout-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Responsive para el botón de logout */
+@media (max-width: 768px) {
+    .btn-logout {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
