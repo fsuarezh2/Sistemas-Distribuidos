@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <button class="icon-btn" onclick="location.href='F_Cuenta.php'">
+            <i class="fas fa-user"></i>
+        </button>
+
+        <!-- Cambiado texto y ruta -->
+        <button class="title-btn" onclick="location.href='F_PrincipalAdmin.html'">
+            PRINCIPAL
+        </button>
+
+        <button class="icon-btn" onclick="location.href='F_Busqueda.php'">
+            <i class="fas fa-magnifying-glass"></i>
+        </button>
+    </header>
+
+    <main>
+        <button class="menu-btn" onclick="location.href='F_ListaMiembros.php'">LISTA DE MIEMBROS</button>
+        <!-- Botón eliminado -->
+        <button class="menu-btn" onclick="location.href='F_EliminarMiembros.php'">ELIMINAR MIEMBROS</button>
+        <button class="menu-btn" onclick="location.href='F_ActualizarMiembros.php'">ACTUALIZAR INFORMACION DE MIEMBROS</button>
+    </main>
+
+</body>
+</html>
